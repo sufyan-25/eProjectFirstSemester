@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TOYO TOYS WEBSITE FAV ICON -->
+    <link rel='icon' href='../logo/Toyo.png'>
+
+    <!-- Font Awsome icons CSS link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- AOS Animation CSS link -->
+    <link rel="stylesheet" href="../css/aos.css">
+
+    <!-- For Toyo Toys Website CSS links -->
+    <link rel="stylesheet" href="../css/styles.css">         <!-- Main CSS file -->
+    <link rel="stylesheet" href="../css/mobile.css">         <!-- For Mobile Responsiveness -->
+    <link rel="stylesheet" href="../css/tablet.css">         <!-- For Tablet Responsiveness -->
+    <link rel="stylesheet" href="../css/brandSlider.css">    <!-- CSS for small sliders -->
+    <link rel="stylesheet" href="../css/brand.css">          <!-- CSS for brand pages -->
+    <link rel="stylesheet" href="../css/products.css">       <!-- CSS for product pages -->
+    <link rel="stylesheet" href="../css/category.css">       <!-- CSS for product pages -->
+    <link rel="stylesheet" href="../css/login.css">       <!-- CSS for product pages -->
+
+    <title>Age Category</title>
+</head>
+<body>
+
+    <!-- /// Header / Navigation Section-->
+    <section class="navigation">
+        <a href="../index.html" class="nav-logo">                          <!-- /// Logo of website-->
+            <img src="../logo/Toyo.png" alt="TOYO">
+        </a>
+        <nav class="nav-search-box">                    <!-- /// Search bar in navigation-->
+            <input type="text" class="search" placeholder="I am looking for...">
+        </nav>
+        <nav class="nav-menu" id="navPages">            <!-- /// Menu-->
+            <ul>
+                <li><a href="../index.html" class="">Home</a></li>
+                <li><a href="#" class="">Category <i class="fa fa-caret-down"></i></a></li>
+                <li id="brandDropDown"><a href="#" class="">Brands <i class="fa fa-caret-down"></i></a></li>
+                <li><a href="#" class="popUpLogIn"><i class="fa fa-user"></i> Login</a></li>
+            </ul>
+        </nav>
+        <div class="brandDrop">
+            <a href="./barbie_brand.html"><img src="../brands/barbie/logo/cover.jpg" alt="Barbie"></a>
+            <a href="./car_brand.html"><img src="../brands/cars/logo/cover.jpg" alt="Cars"></a>
+            <a href="./disney_brand.html"><img src="../brands/disneyPrincess/logo/cover.jpg" alt="Disney Princess"></a>
+            <a href="./frozen_brand.html"><img src="../brands/frozen/logo/cover.jpg" alt="Frozen"></a>
+            <a href="./hotWheel_brand.html"><img src="../brands/hotWheel/logo/cover.jpg" alt="Hot Wheel"></a>
+            <a href="./jurassic_brand.html"><img src="../brands/jurassic/logo/cover.jpg" alt="Jurassic Park"></a>
+            <a href="./monster_brand.html"><img src="../brands/monsterHigh/logo/cover.jpg" alt="Monster High"></a>
+            <a href="./wwe_brand.html"><img src="../brands/wwe/logo/cover.jpg" alt="WWE"></a>
+        </div>
+    </section>
+    <!-- /// Header Section End-->
+<marquee behavior="alternate" direction="left">Add a prehistoric touch to playtime by shopping this collection of Jurassic World dinosaur toys. Popular dinosaur figures from the Jurassic Park world are available, giving kids the chance for imaginative play with a Stegosaurus, T-Rex, and more. Collectors will love the Jurassic World Special Edition figures featuring characters from the popular film</marquee>
+    <!-- /// Product Section Start-->
+
+    <!-- /// BRAND COVER PICTURE-->
+    <div class="coverPic">
+
+    </div>
+<br><hr>
+    <h1 class="brandHead">Filter by Age</h1>
+<hr><br>
+    <div class="filter">
+        <div class="filterRow">
+            <h3>Select Age</h3>
+            <input type="radio" name="age" value="all" onchange="filterProducts()" checked>
+            <label for="age-all">All Ages</label>
+            <input type="radio" name="age" value="0-2" onchange="filterProducts()">
+            <label for="age-0-2">0-2 years</label><br>
+            <input type="radio" name="age" value="3-4" onchange="filterProducts()">
+            <label for="age-3-5">3-5 years</label><br>
+            <input type="radio" name="age" value="5-6" onchange="filterProducts()">
+            <label for="age-6-8">6-8 years</label><br>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <div class="filterRow">
+            <h3>Select Brand</h3>
+            <input type="radio" name="brand" value="all" onchange="filterProducts()" checked>
+            <label for="brand-all">All Brands</label>
+            <input type="radio" name="brand" value="barbie" onchange="filterProducts()">
+            <label for="brand-mattel">Barbie</label><br>
+            <input type="radio" name="brand" value="jurassic" onchange="filterProducts()">
+            <label for="brand-lego">Jurassic</label><br>
+            <input type="radio" name="brand" value="frozen" onchange="filterProducts()">
+            <label for="brand-hasbro">Frozen</label><br>
+            <input type="radio" name="brand" value="monsterhigh" onchange="filterProducts()">
+            <label for="brand-fisher-price">Monster High</label><br>
+            <input type="radio" name="brand" value="cars" onchange="filterProducts()">
+            <label for="brand-fisher-price">Cars</label><br>
+        </div>
+
+    </div>
+    <br><hr>
+    <!-- /// BRANDS CARDS SECTION START-->
+    <div class="brandContainer">
+    <div class="brandRow">
+                <!-- /// Product Cards-->
+        <a href="../brands/monsterHigh/pro1/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="0-2">         <!-- /// Card 1-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/monsterHigh/pro1/thumb.jpg" alt="monster high">
+                <img class="hoverImg mon" src="../brands/monsterHigh/pro1/hover.jpg" alt="monster high">
+            </div>
+            <div class="bTitle">
+                Monster High Castle and other collections
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro2/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="0-2">         <!-- /// Card 1-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/monsterHigh/pro2/thumb.jpg" alt="monster high">
+                <img class="hoverImg mon" src="../brands/monsterHigh/pro2/hover.jpg" alt="monster high">
+            </div>
+            <div class="bTitle">
+                Jasmin Collection Monster High
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro3/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="0-2">         <!-- /// Card 1-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/monsterHigh/pro3/thumb.jpg" alt="monster high">
+                <img class="hoverImg mon" src="../brands/monsterHigh/pro3/hover.jpg" alt="monster high">
+            </div>
+            <div class="bTitle">
+                Jasmin Collection Monster High
+            </div>
+        </a>
+        <a href="../brands/frozen/pro2/product.html" target="_blank" class="brandCard" data-name="frozen" data-age="3-4">         <!-- /// Card 2-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/frozen/pro2/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg" src="../brands/frozen/pro2/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/cars/pro2/product.html" target="_blank" class="brandCard" data-name="cars" data-age="3-4">         <!-- /// Card 2-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/cars/pro2/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg" src="../brands/cars/pro2/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro5/product.html" target="_blank" class="brandCard" data-name="monster" data-age="3-4">         <!-- /// Card 2-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/monsterHigh/pro5/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg" src="../brands/monsterHigh/pro5/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/frozen/pro1/product.html" target="_blank" class="brandCard" data-name="frozen" data-age="3-4">         <!-- /// Card 2-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/frozen/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg" src="../brands/frozen/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/cars/pro3/product.html" target="_blank" class="brandCard" data-name="cars" data-age="5-6">         <!-- /// Card 3-->
+            <div class="brandImg">
+                <img class="defaultImg car" src="../brands/cars/pro3/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg car" src="../brands/cars/pro3/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic World Hammond Collection Pyroraptor Dinosaur Action Figure With 14 Articulations
+            </div>
+        </a>
+        <a href="../brands/jurassic/pro3/product.html" target="_blank" class="brandCard" data-name="jurassic" data-age="5-6">         <!-- /// Card 3-->
+            <div class="brandImg">
+                <img class="defaultImg car" src="../brands/jurassic/pro3/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg car" src="../brands/jurassic/pro3/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic World Hammond Collection Pyroraptor Dinosaur Action Figure With 14 Articulations
+            </div>
+        </a>
+        <a href="../brands/cars/pro1/product.html" target="_blank" class="brandCard" data-name="cars" data-age="5-6">         <!-- /// Card 3-->
+            <div class="brandImg">
+                <img class="defaultImg car" src="../brands/cars/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg car" src="../brands/cars/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic World Hammond Collection Pyroraptor Dinosaur Action Figure With 14 Articulations
+            </div>
+        </a>
+        <a href="../brands/hotwheel/pro1/product.html" target="_blank" class="brandCard" data-name="hotWheel" data-age="5-6">         <!-- /// Card 4-->
+            <div class="brandImg">
+                <img class="defaultImg wheel" src="../brands/hotwheel/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg wheel" src="../brands/hotwheel/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic World Battle Roarin’ Becklespinax Dinosaur Action Figure Toy, Rampage Strike
+            </div>
+        </a>
+        <a href="../brands/disneyPrincess/pro1/product.html" target="_blank" class="brandCard" data-name="disneyPrincess" data-age="0-2">         <!-- /// Card 5-->
+            <div class="brandImg">
+                <img class="defaultImg disney" src="../brands/disneyPrincess/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg disney" src="../brands/disneyPrincess/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/wwe/pro1/product.html" target="_blank" class="brandCard" data-name="wwe" data-age="5-6">         <!-- /// Card 6-->
+            <div class="brandImg">
+                <img class="defaultImg wwe" src="../brands/wwe/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg wwe" src="../brands/wwe/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro4/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="3-4">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/monsterHigh/pro4/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/monsterHigh/pro4/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/jurassic/pro1/product.html" target="_blank" class="brandCard" data-name="jurassic" data-age="3-4">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/jurassic/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/jurassic/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/barbie/pro1/product.html" target="_blank" class="brandCard" data-name="barbie" data-age="3-4">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/barbie/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/barbie/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/barbie/pro2/product.html" target="_blank" class="brandCard" data-name="barbie" data-age="0-2">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/barbie/pro2/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/barbie/pro2/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/barbie/pro3/product.html" target="_blank" class="brandCard" data-name="barbie" data-age="0-2">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/barbie/pro3/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/barbie/pro3/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/jurassic/pro2/product.html" target="_blank" class="brandCard" data-name="jurassic" data-age="3-4">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/jurassic/pro2/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/jurassic/pro2/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro6/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="3-4">         <!-- /// Card 1-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/monsterHigh/pro6/thumb.jpg" alt="monster high">
+                <img class="hoverImg mon" src="../brands/monsterHigh/pro6/hover.jpg" alt="monster high">
+            </div>
+            <div class="bTitle">
+                Monster High Castle and other collections
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro7/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="5-6">         <!-- /// Card 1-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/monsterHigh/pro7/thumb.jpg" alt="monster high">
+                <img class="hoverImg mon" src="../brands/monsterHigh/pro7/hover.jpg" alt="monster high">
+            </div>
+            <div class="bTitle">
+                Jasmin Collection Monster High
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro8/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="0-2">         <!-- /// Card 1-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/monsterHigh/pro8/thumb.jpg" alt="monster high">
+                <img class="hoverImg mon" src="../brands/monsterHigh/pro8/hover.jpg" alt="monster high">
+            </div>
+            <div class="bTitle">
+                Jasmin Collection Monster High
+            </div>
+        </a>
+        <a href="../brands/frozen/pro5/product.html" target="_blank" class="brandCard" data-name="frozen" data-age="0-2">         <!-- /// Card 2-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/frozen/pro5/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg" src="../brands/frozen/pro5/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/cars/pro4/product.html" target="_blank" class="brandCard" data-name="cars" data-age="0-2">         <!-- /// Card 2-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/cars/pro4/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg" src="../brands/cars/pro4/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro9/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="3-4">         <!-- /// Card 2-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/monsterHigh/pro9/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg" src="../brands/monsterHigh/pro9/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/frozen/pro3/product.html" target="_blank" class="brandCard" data-name="frozen" data-age="3-4">         <!-- /// Card 2-->
+            <div class="brandImg">
+                <img class="defaultImg" src="../brands/frozen/pro3/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg" src="../brands/frozen/pro3/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/cars/pro5/product.html" target="_blank" class="brandCard" data-name="cars" data-age="5-6">         <!-- /// Card 3-->
+            <div class="brandImg">
+                <img class="defaultImg car" src="../brands/cars/pro5/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg car" src="../brands/cars/pro5/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic World Hammond Collection Pyroraptor Dinosaur Action Figure With 14 Articulations
+            </div>
+        </a>
+        <a href="../brands/jurassic/pro4/product.html" target="_blank" class="brandCard" data-name="jurassic" data-age="5-6">         <!-- /// Card 3-->
+            <div class="brandImg">
+                <img class="defaultImg car" src="../brands/jurassic/pro5/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg car" src="../brands/jurassic/pro5/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic World Hammond Collection Pyroraptor Dinosaur Action Figure With 14 Articulations
+            </div>
+        </a>
+        <a href="../brands/cars/pro6/product.html" target="_blank" class="brandCard" data-name="cars" data-age="5-6">         <!-- /// Card 3-->
+            <div class="brandImg">
+                <img class="defaultImg car" src="../brands/cars/pro6/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg car" src="../brands/cars/pro6/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic World Hammond Collection Pyroraptor Dinosaur Action Figure With 14 Articulations
+            </div>
+        </a>
+        <a href="../brands/hotwheel/pro1/product.html" target="_blank" class="brandCard" data-name="hotWheel" data-age="5-6">         <!-- /// Card 4-->
+            <div class="brandImg">
+                <img class="defaultImg wheel" src="../brands/hotwheel/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg wheel" src="../brands/hotwheel/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                Jurassic World Battle Roarin’ Becklespinax Dinosaur Action Figure Toy, Rampage Strike
+            </div>
+        </a>
+        <a href="../brands/disneyPrincess/pro1/product.html" target="_blank" class="brandCard" data-name="disneyPrincess" data-age="0-2">         <!-- /// Card 5-->
+            <div class="brandImg">
+                <img class="defaultImg disney" src="../brands/disneyPrincess/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg disney" src="../brands/disneyPrincess/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/wwe/pro1/product.html" target="_blank" class="brandCard" data-name="wwe" data-age="5-6">         <!-- /// Card 6-->
+            <div class="brandImg">
+                <img class="defaultImg wwe" src="../brands/wwe/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg wwe" src="../brands/wwe/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/monsterHigh/pro4/product.html" target="_blank" class="brandCard" data-name="monsterhigh" data-age="3-4">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/monsterHigh/pro4/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/monsterHigh/pro4/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/jurassic/pro1/product.html" target="_blank" class="brandCard" data-name="jurassic" data-age="3-4">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/jurassic/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/jurassic/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/barbie/pro1/product.html" target="_blank" class="brandCard" data-name="barbie" data-age="3-4">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/barbie/pro1/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/barbie/pro1/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/barbie/pro2/product.html" target="_blank" class="brandCard" data-name="barbie" data-age="0-2">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/barbie/pro2/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/barbie/pro2/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/barbie/pro3/product.html" target="_blank" class="brandCard" data-name="barbie" data-age="0-2">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/barbie/pro3/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/barbie/pro3/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+        <a href="../brands/jurassic/pro2/product.html" target="_blank" class="brandCard" data-name="jurassic" data-age="3-4">         <!-- /// Card 7-->
+            <div class="brandImg">
+                <img class="defaultImg mon" src="../brands/jurassic/pro2/thumb.jpg" alt="T-Rex">
+                <img class="hoverImg mon" src="../brands/jurassic/pro2/hover.jpg" alt="T-Rex">
+            </div>
+            <div class="bTitle">
+                    Jurassic Park Tyrannosaurus Rex With Sounds
+            </div>
+        </a>
+    </div>
+</div>
+<br>
+<hr>
+<br>
+    <!-- /// BRANDS CARDS SECTION END-->
+
+    <!-- /// Footer Section -->
+    <footer class="foot-section">
+        <div class="foot-logo">         <!-- /// A logo in the footer -->
+        </div>
+        <form class="foot-sub">          <!-- /// Subscribe button with input-->
+            <input type="email" placeholder="Subscribe here for upcoming updates" required>
+            <button class="submit">Subscribe</button>
+        </form>
+        <div class="foot-links">        <!-- /// Links of pages-->
+            <ul>
+                <li><a href="./about.html">About us</a></li>
+                <li><a href="./contact.html">Contact us</a></li>
+                <li><a href="#">Terms & conditions</a></li>
+            </ul>
+        </div>
+        <div class="foot-help">
+            <div class="locate">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14479.610514492117!2d67.024241!3d24.867175!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e6b1566c46f%3A0x65318f4eb62c7aa8!2sAptech%20Computer%20Education%20Garden%20Center!5e0!3m2!1sen!2s!4v1726304280983!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                
+            </div>
+        </div>
+        <div class="foot-links">        <!-- /// Links of pages-->
+            <ul class="social-links">
+                <li><a href="https://www.instagram.com/aptechgardencenter/?hl=en" target="_blank"><i class="fa fa-instagram"></i></a></li>
+                <li><a href="https://www.facebook.com/AptechGardenCenter/" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                <li><a href="https://aptechgarden.com/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
+                <li><a href="https://wa.me/+923353507154" target="_blank"><i class="fa fa-whatsapp"></i></a></li>
+            </ul>
+        </div>
+    </footer>
+    <!-- /// Footer End -->
+     
+
+    <!-- LOGIN FORM WITH POSITION FIXED -->
+    <div class="formContainer">
+        <div class="formRow">
+          <a href="#" class="close">X</a>
+          <div class="formLogo">
+            <video src="../logo/Toyo anima.mp4" autoplay muted></video>
+          </div>
+          <div class="formField">
+            <form type="#">
+              <input
+                class="formInp"
+                type="email"
+                placeholder="Email address or phone number"
+                required
+              />
+              <input
+                class="formInp"
+                type="password"
+                placeholder="Password"
+                required
+              />
+              <button class="formBtn" type="submit">Log in</button>
+              <a href="#">Forgot password?</a>
+            </form>
+            <button class="formBtn">Sign up here</button>
+          </div>
+        </div>
+      </div>
+  
+
+    <!-- /// Javascript Here -->
+    <script src="../js/javascript.js"></script>
+    <script src="../js/category.js"></script>
+
+</body>
+</html>

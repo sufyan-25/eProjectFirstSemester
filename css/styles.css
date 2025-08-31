@@ -1,0 +1,371 @@
+/* Apply on whole body or page */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+/* Header/Navigation section  */
+.navigation{
+    width: 100%;
+    height: 70px;
+    background-color: rgb(22, 22, 22);
+    display: grid;
+    grid-template-columns: 20% 1fr 40%;
+    align-items: center;
+    z-index: 1;
+}
+/* Navigation Logo Section */
+.nav-logo{
+    background-color: rgb(22, 22, 22);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    height: 100%;
+    color: antiquewhite;
+}
+.nav-logo img{
+    width: fit-content;
+    height: 60px;
+}
+/* Navigation Search box */
+.nav-search-box{
+    width: 90%;
+}
+.search{
+    outline: none;
+    font-size: 15px;
+    padding:5px 15px;
+    border: 0px;
+    border-radius: 100px;
+    width: 90%;
+    height: 25px;
+}
+/* Navigation Pages/Links */
+.nav-menu{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.nav-menu ul{
+    height: 40px;
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+.nav-menu ul li{
+    height: 100%;
+    width: 100%;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease-in-out;
+    border-radius: 5px;
+}
+.nav-menu ul li a{
+    color: aliceblue;
+    font-size: 15px;
+    padding: 15px;
+}
+
+/* Drop Down In Brands in navigation */
+.brandDrop{
+    overflow: hidden;
+    height: 260px;
+    width: 100%;
+    display: none;
+    gap: 20px;
+    align-items: center;
+    opacity: 0;
+    padding-left: 10%;
+    position: absolute;
+    top: 60px;
+    grid-template-columns: repeat(4,1fr);
+    background-color: white;
+    gap: 20px;
+    transition: all .5s ease-in-out;
+}
+.brandDrop.show{
+    display: grid;
+    opacity: 1;
+    top: 70px;
+    z-index: 1;
+}
+.brandDrop a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    margin: 20px 0px;
+}
+.brandDrop a img{
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    transition: all .2s ease-in-out;
+}
+.brandDrop a:hover img{
+    transform: translateY(-5px);
+}
+
+/* Navigation Links animatioin using 3d perspective */
+
+.nav-menu ul li:hover{
+    transform: rotateX(25deg);
+    background-color: #ff6600;
+    color: black;
+}
+.hamburger{
+    display: none;
+}
+
+/* Header / Navigation END//////// */
+
+/* Hero Section START HERE*/
+.hero-container{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: rgb(22, 22, 22);
+}
+    /* HERO SLIDER */
+.mega-slider{
+    width: 100%;
+    height: 85%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5%;
+}
+#slider-container{
+    width: 400%;
+    height: 100%;
+    display: flex;
+    transition: all 0.8s ease-in-out;
+    align-items: center;
+
+}
+.slide{
+    display: flex;
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+}
+.slideRow{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:contain;
+}
+.slideColumn1, .slideColumn2, .slideColumn3{
+    height: 100%;
+    width: 100%;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ///Slider Controls */
+#btnLeft{
+    left: 40%;
+    bottom: 10px;
+}
+#btnRight{
+    right: 40%;
+    bottom: 10px;
+}
+#btnLeft,#btnRight{
+    display: flex;
+    align-items: center;
+    color: aliceblue;
+    z-index: 1;
+    position: absolute;
+    padding: 0px 20px;
+    height: 10%;
+    font-size: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    user-select: none;
+}
+#btnLeft:hover,#btnRight:hover{
+    opacity: .6;
+    
+}
+/* **HERO SLIDER END HERE** */
+
+/* **FEATURED SECTION START HERE** */
+.featuredContainer{
+    display: flex;
+    justify-content: space-around;
+    width: auto;
+    height: fit-content;
+    padding: 1%;
+}
+.featuredRow{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    gap: 10px;
+    width: 100%;
+    height: fit-content;
+    margin: 1%;
+    transition: all .5s ease-in-out;
+}
+
+.feColumn1, .feColumn2, .feColumn3{
+    cursor: pointer;
+    width: 100%;
+    height: 300px;
+    background-repeat: no-repeat;
+    margin: 1%;
+    transition: all .2s ease-in-out;
+    background-size: cover;
+    position: relative;
+}
+.feColumn2{
+    background-image: url('../brands/disneyPrincess/pro1/hover.jpg');
+    background-position: center;
+}
+.feColumn3{
+    background-image: url('../brands/hotwheel/pro8/hover.jpg');
+    background-position: center;
+}
+.feColumn1{
+    position: relative;
+    height: 600px;
+    background-position: center;
+    background-image: url('../brands/features/spider-thumb2.webp');
+}
+
+.feColumn1:hover{
+    background-image: url('../brands/features/thumb.jpg');
+}
+.feColumn2:hover{
+    background-image: url('../brands/disneyPrincess/pro2/hover.jpg');
+}
+.feColumn3:hover{
+    background-image: url('../brands/hotwheel/pro8/thumb.jpg');
+}
+.feColumn1:hover .bTitle{
+    z-index: 1;
+    opacity: 1;
+}
+.feColumn2:hover .bTitle{
+    z-index: 1;
+    opacity: 1;
+}
+.feColumn3:hover .bTitle{
+    z-index: 1;
+    opacity: 1;
+}
+
+
+/* **FEATURED SECTION END HERE** */
+
+/* Footer Section */
+.foot-section{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(26, 26, 26);
+}
+.foot-logo{
+    height: 60px;
+}
+.foot-logo img{
+    width: fit-content;
+    height: 60px;
+}
+.foot-sub{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-sub input{
+    height: 50%;
+    width: 50%;
+    color: azure;
+    background-color: transparent;
+    border: 0px;
+    outline: 0px;
+    border-bottom: 2px solid #ff6600;
+    margin: 0px 50px;
+    padding: 0px 30px;  
+}
+.foot-sub button{
+    cursor: pointer;
+    width: 200px;
+    height: 40px;
+    color: white;
+    font-size: 1.1em;
+    background-color: #ff6600;
+    border: 0px;
+    border-radius: 5px;
+    transition: all 0.5s ease-in-out;
+}
+.foot-links{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+.foot-links ul{
+    width: 100%;
+    height: fit-content;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-links ul li{
+    height: 50px;
+    padding: 5px 0px;
+    margin: 0% 20px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transform-style: preserve-3d;
+    perspective: 500px;
+}
+.foot-links ul li a{
+    border-radius: 5px;
+    padding: 10px 20px;
+    color: aliceblue;
+    font-size: 15px;
+    transition: all 0.5s ease-in-out;
+
+}
+/* Footer Navigation Links animatioin using 3d perspective */
+.foot-links ul li:hover a{
+    transform: rotateX(-15deg) rotateY(-15deg);
+    background-color: #ff6600;
+    color: black;
+}
+

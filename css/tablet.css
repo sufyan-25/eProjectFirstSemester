@@ -1,0 +1,89 @@
+@media screen and (max-width: 900px) {
+    
+    /* Header/Navigation section  */
+    .navigation{
+        height: 70px;
+        display: grid;
+        grid-template-columns: 20% 80%;
+        align-items: center;
+        padding: 0px;
+        overflow: hidden;
+    }
+    /* Navigation Logo Section */
+    .nav-logo{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        margin: 0px;
+        text-align: center;
+    }
+    .nav-logo img{
+        width: fit-content;
+        height: 40px;
+    }
+    /* Navigation Search box */
+    .nav-search-box{
+        width: 100%;
+        text-align: center;
+    }
+    .search{
+        width: 80%;
+        height: 25px;
+        font-size: 1em;
+    }
+    /* Navigation Pages/Links */
+    .nav-menu{
+        width: 100%;
+        height: 50px;
+        background-color: rgb(22, 22, 22);
+        position: fixed;
+        bottom: 0px;
+        z-index: 2;
+    }
+    .nav-menu ul{
+        width: 100%;
+        height: 100%;
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .nav-menu ul li{
+        border-radius: 0px;
+        border: 1px solid #ff6600;
+        width: 100%;
+        height: 100%;
+        padding: 0px 0px;
+        margin: 0px 0px;
+        justify-content: center;
+    }
+    .nav-menu ul li a{
+        font-size: 12px;
+    }
+
+    .featuredContainer{
+        flex-direction: column;
+        padding: 10px;
+    }
+    .featuredRow{
+        display: flex;
+        flex-direction: column;
+        overflow: visible;
+        gap: 10px;
+        width: 100%;
+        height: fit-content;
+        margin: 0%;
+        transition: all .5s ease-in-out;
+    }
+    
+    .feColumn2, .feColumn3, .feColumn1{
+        border-radius: 25px;
+        background-size: cover;
+        height: 200px;
+    }
+    .feColumn1{
+        height: 200px;
+        background-image: url('../brands/features/spider-thumb2.webp');
+    }
+}

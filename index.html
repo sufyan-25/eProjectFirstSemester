@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- TOYO TOYS WEBSITE FAV ICON -->
+    <link rel="icon" href="./logo/Toyo.png" />
+
+    <!-- Font Awsome icons CSS link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <!-- AOS Animation CSS link -->
+    <link rel="stylesheet" href="./css/aos.css" />
+
+    <!-- For Toyo Toys Website CSS links -->
+    <!-- Main CSS file -->
+    <link rel="stylesheet" href="./css/styles.css" />
+    <!-- For Mobile Responsiveness -->
+    <link rel="stylesheet" href="./css/mobile.css" />
+    <!-- For Tablet Responsiveness -->
+    <link rel="stylesheet" href="./css/tablet.css" />
+    <!-- CSS for small sliders -->
+    <link rel="stylesheet" href="./css/brandSlider.css" />
+    <!-- CSS for brand pages -->
+    <link rel="stylesheet" href="./css/brand.css" />
+    <!-- CSS for product pages -->
+    <link rel="stylesheet" href="./css/products.css" />
+    <!-- CSS for Log In form -->
+    <link rel="stylesheet" href="./css/login.css" />
+
+    <title>Toyo Toys</title>
+  </head>
+  <body>
+    <!-- /// Header / Navigation Section-->
+    <section class="navigation">
+      <a class="nav-logo" href="#">
+        <!-- /// Logo of website-->
+        <img src="./logo/Toyo.png" alt="Toyo Toys" />
+      </a>
+      <nav class="nav-search-box">
+        <!-- /// Search bar in navigation-->
+        <input type="text" class="search" placeholder="I am looking for..." />
+      </nav>
+      <nav class="nav-menu" id="navPages">
+        <!-- /// Menu-->
+        <ul>
+          <li><a href="./index.html" class="active">Home</a></li>
+          <li><a href="./webpages/category.html" class="">Category</a></li>
+          <li id="brandDropDown">
+            <a href="#" class="">Brands <i class="fa fa-caret-down"></i></a>
+          </li>
+          <li>
+            <a href="#" class="popUpLogIn"><i class="fa fa-user"></i> Login</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="brandDrop">
+        <a href="./webpages/barbie_brand.html"
+          ><img src="./brands/barbie/logo/cover.jpg" alt="Barbie"
+        /></a>
+        <a href="./webpages/car_brand.html"
+          ><img src="./brands/cars/logo/cover.jpg" alt="Cars"
+        /></a>
+        <a href="./webpages/disney_brand.html"
+          ><img
+            src="./brands/disneyPrincess/logo/cover.jpg"
+            alt="Disney Princess"
+        /></a>
+        <a href="./webpages/frozen_brand.html"
+          ><img src="./brands/frozen/logo/cover.jpg" alt="Frozen"
+        /></a>
+        <a href="./webpages/hotwheel_brand.html"
+          ><img src="./brands/hotWheel/logo/cover.jpg" alt="Hot Wheel"
+        /></a>
+        <a href="./webpages/jurassic_brand.html"
+          ><img src="./brands/jurassic/logo/cover.jpg" alt="Jurassic Park"
+        /></a>
+        <a href="./webpages/monster_brand.html"
+          ><img src="./brands/monsterHigh/logo/cover.jpg" alt="Monster High"
+        /></a>
+        <a href="./webpages/wwe_brand.html"
+          ><img src="./brands/wwe/logo/cover.jpg" alt="WWE"
+        /></a>
+      </div>
+    </section>
+    <!-- /// Header Section End-->
+
+    <!-- /// Hero / SLIDER Section Start-->
+    <section class="hero-container">
+      <div id="btnLeft" onclick="moveSlide(-1)"><a>&#10094;</a></div>
+      <!-- Slider control button left -->
+      <div class="mega-slider">
+        <div id="slider-container">
+          <!-- First Slide Coding Here -->
+          <div class="slide">
+            <div
+              class="slideRow"
+              style="background-image: url('./brands/features/jurassic\ cover.jpeg')"
+            >
+              <!-- (Discarded by designer) Cards in slide Column 1 and 3 and 2 is for brand Logo and in responsive Column 1 & 3 will be hide 
+              <div class="slideColumn1" >
+                <a
+                  data-aos="zoom-in-up"
+                  href="./brands/jurassic/pro1/product.html"
+                  target="_blank"
+                  class="brandCard"
+                >
+                  <div class="brandImg">
+                    <img
+                      class="defaultImg"
+                      src="./brands/jurassic/pro1/thumb.jpg"
+                      alt="T-Rex"
+                    />
+                    <img
+                      class="hoverImg"
+                      src="./brands/jurassic/pro1/hover.jpg"
+                      alt="T-Rex"
+                    />
+                  </div>
+                  <div class="bTitle">
+                    Jurassic Park Electronic Real Feel Tyrannosaurus Rex With
+                    Sounds
+                  </div>
+                </a>
+                <a
+                  data-aos="zoom-in-down"
+                  href="./brands/jurassic/pro1/product.html"
+                  target="_blank"
+                  class="brandCard"
+                >
+                  <div class="brandImg">
+                    <img
+                      class="defaultImg"
+                      src="./brands/jurassic/pro1/thumb.jpg"
+                      alt="T-Rex"
+                    />
+                    <img
+                      class="hoverImg"
+                      src="./brands/jurassic/pro1/hover.jpg"
+                      alt="T-Rex"
+                    />
+                  </div>
+                  <div class="bTitle">
+                    Jurassic Park Electronic Real Feel Tyrannosaurus Rex With
+                    Sounds
+                  </div>
+                </a>
+              </div>-->
+              <!-- Slide Column 2 it contains logo of brand and a button -->
+              <div class="slideColumn2">
+                <a href="./webpages/jurassic_brand.html"
+                  ><img src="./brands/jurassic/logo/thumb2.png" alt="Jurassic"
+                /></a>
+              </div>
+              <!-- (Discarded by designer) Cards in slide Column 1 and 3 and 2 is for brand Logo and in responsive Column 1 & 3 will be hide 
+              <div class="slideColumn3" style="display: none">
+                <a
+                  data-aos="zoom-in-up"
+                  href="./brands/jurassic/pro1/product.html"
+                  target="_blank"
+                  class="brandCard"
+                >
+                  <div class="brandImg">
+                    <img
+                      class="defaultImg"
+                      src="./brands/jurassic/pro1/thumb.jpg"
+                      alt="T-Rex"
+                    />
+                    <img
+                      class="hoverImg"
+                      src="./brands/jurassic/pro1/hover.jpg"
+                      alt="T-Rex"
+                    />
+                  </div>
+                  <div class="bTitle">
+                    Jurassic Park Electronic Real Feel Tyrannosaurus Rex With
+                    Sounds
+                  </div>
+                </a>
+                <a
+                  data-aos="zoom-in-down"
+                  href="./brands/jurassic/pro1/product.html"
+                  target="_blank"
+                  class="brandCard"
+                >
+                  <div class="brandImg">
+                    <img
+                      class="defaultImg"
+                      src="./brands/jurassic/pro2/thumb.jpg"
+                      alt="T-Rex"
+                    />
+                    <img
+                      class="hoverImg"
+                      src="./brands/jurassic/pro2/hover.jpg"
+                      alt="T-Rex"
+                    />
+                  </div>
+                  <div class="bTitle">
+                    Jurassic Park Electronic Real Feel Tyrannosaurus Rex With
+                    Sounds
+                  </div>
+                </a>
+              </div>-->
+            </div>
+          </div>
+
+          <!-- Second Slide Coding Here -->
+          <div class="slide">
+            <div
+              class="slideRow"
+              style="
+                background-image: url('./brands/features/barbie\ cover.webp');
+              "
+            >
+              <div class="slideColumn2">
+                <a href="./webpages/barbie_brand.html"
+                  ><img src="./brands/barbie/logo/thumb2.png" alt="Barbie"
+                /></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Third Slide Coding Here -->
+          <div class="slide">
+            <div
+              class="slideRow"
+              style="
+                background-image: url('./brands/features/monstercover.jpeg');
+              "
+            >
+              <div class="slideColumn2">
+                <a href="./webpages/monster_brand.html"
+                  ><img src="./brands/monsterHigh/logo/thumb.png" alt="Monster High"
+                /></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fourth Slide Coding Here -->
+          <div class="slide">
+            <div
+              class="slideRow"
+              style="
+                background-image: url('./brands/features/hotwheel cover.jpeg');
+              "
+            >
+              <div class="slideColumn2">
+                <a href="./webpages/wheel_brand.html"
+                  ><img src="./brands/hotWheel/logo/thumb2.png" alt=""
+                /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="btnRight" onclick="moveSlide(1)"><a>&#10095;</a></div>
+      <!-- Slider control button right -->
+    </section>
+    <!-- /// Hero / SLIDER Section End -->
+
+    <!-- /// TOP BRANDS CATEORY SECTION WITH SLIDER START HERE-->
+    <br />
+    <hr />
+    <br />
+    <h1 style='text-align: center; color: #ff6600; margin-left: 40px;'>Top Brands</h1>
+    <br />
+    <hr />
+    <section data-aos="fade-up" class="top-brands">
+      <div class="br-left" onclick="moveBrands(-1)"><a>&#10094;</a></div>
+      <!-- Slider control button left -->
+      <div class="brand-container">
+        <div class="brand-slider">
+          <div class="brand-slide">
+            <a href="./webpages/barbie_brand.html"
+              ><img class="flip" src="./brands/barbie/logo/thumb.png" alt="1"
+            /></a>
+            <a href="./webpages/jurassic_brand.html"
+              ><img
+                class="flip"
+                src="./brands/jurassic/logo/thumb 1.png"
+                alt=""
+            /></a>
+            <a href="./webpages/cars_brand.html"
+              ><img class="flip" src="./brands/cars/logo/cover.jpg" alt=""
+            /></a>
+            <a href="./webpages/wwe_brand.html"
+              ><img class="flip" src="./brands/wwe/logo/thumb.jpg" alt=""
+            /></a>
+          </div>
+          <div class="brand-slide">
+            <a href="./webpages/disney_brand.html"
+              ><img class="flip" src="./brands/disneyPrincess/logo/thumb.jpg"
+            /></a>
+            <a href="./webpages/hotwheel_brand.html"
+              ><img class="flip" src="./brands/hotWheel/logo/thumb.jpg" alt=""
+            /></a>
+            <a href="./webpages/monster_brand.html"
+              ><img
+                class="flip"
+                src="./brands/monsterHigh/logo/cover.jpg"
+                alt=""
+            /></a>
+            <a href="./webpages/frozen_brand.html"
+              ><img class="flip" src="./brands/frozen/logo/cover.jpg" alt=""
+            /></a>
+          </div>
+        </div>
+      </div>
+      <div class="br-right" onclick="moveBrands(1)"><a>&#10095;</a></div>
+      <!-- Slider control button right -->
+    </section>
+
+    <!-- /// TOP BRANDS CATEORY SECTION WITH SLIDER END HERE -->
+
+    <br />
+    <hr />
+    <br />
+    <h1 style='text-align: center; color: #ff6600; margin-left: 40px;'>Featured</h1>
+    <br />
+    <hr />
+
+    <!-- /// FEATURED SECTION WITH SLIDER START HERE -->
+    <section data-aos="fade-right" class="featuredContainer">
+      <div class="featuredRow">
+        <a class="feColumn2" href="./webpages/disney_brand.html">
+          <div class="bTitle">
+            Disney Electronic Real Feel dolls With Sounds and modifications and avaivable in your desire
+          </div>
+        </a>
+        <a class="feColumn3" href="./webpages/wheel_brand.html">
+          <div class="bTitle">
+            Disney Electronic Real Feel dolls With Sounds and modifications and avaivable in your desire
+          </div>
+        </a>
+      </div>
+      <div class="featuredRow">
+        <a class="feColumn1">
+          <div class="bTitle">
+            New Spiderman Miles Morales Homecoming Multiversal Toys for your doorsteps .....
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- /// FEATURED SECTION WITH SLIDER END HERE -->
+
+    <br />
+    <hr />
+    <br />
+    <h1 style='text-align: center; color: #ff6600; margin-left: 40px;'>New Arrival</h1>
+    <br />
+    <hr />
+
+    <!-- /// NEW Arrival SECTION WITH SLIDER START HERE -->
+    <section data-aos="fade-right" class="top-brands">
+      <div class="br-left" onclick="moveAge(-1)"><a>&#10094;</a></div>
+      <!-- Slider control button left -->
+      <div class="brand-container">
+        <div class="brand-slider" id="ageSlider">
+          <div class="brandAge">
+            <a href="./brands/barbie/pro1/product.html" target="_blank" class="brandCard">
+              <div class="brandImg">
+                <img
+                  class="defaultImg"
+                  src="./brands/barbie/pro1/thumb.jpg"
+                  alt="T-Rex"
+                />
+                <img
+                  class="hoverImg"
+                  src="./brands/barbie/pro1/hover.jpg"
+                  alt="T-Rex"
+                />
+              </div>
+              <div class="bTitle">
+                Barbie Collection comb and furniture With Sounds
+              </div>
+            </a>
+            <a href="./brands/hotwheel/pro1/product.html" target="_blank" class="brandCard">
+              <div class="brandImg">
+                <img
+                  class="defaultImg"
+                  src="./brands/hotwheel/pro1/thumb.jpg"
+                  alt="T-Rex"
+                />
+                <img
+                  class="hoverImg"
+                  src="./brands/hotwheel/pro1/hover.jpg"
+                  alt="T-Rex"
+                />
+              </div>
+              <div class="bTitle">
+                Mega Ride collection with mega .. . . .
+              </div>
+            </a>
+            <a href="./brands/hotwheel/pro2/product.html" target="_blank" class="brandCard">
+              <div class="brandImg">
+                <img
+                  class="defaultImg"
+                  src="./brands/hotwheel/pro2/thumb.jpg"
+                  alt="T-Rex"
+                />
+                <img
+                  class="hoverImg"
+                  src="./brands/hotwheel/pro2/hover.jpg"
+                  alt="T-Rex"
+                />
+              </div>
+              <div class="bTitle">
+                Giganato ride with cars collection .....
+              </div>
+            </a>
+            <a href="./brands/jurassic/pro1/product.html" target="_blank" class="brandCard">
+              <div class="brandImg">
+                <img
+                  class="defaultImg"
+                  src="./brands/jurassic/pro1/thumb.jpg"
+                  alt="T-Rex"
+                />
+                <img
+                  class="hoverImg"
+                  src="./brands/jurassic/pro1/hover.jpg"
+                  alt="T-Rex"
+                />
+              </div>
+              <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+              </div>
+            </a>
+          </div>
+          <div class="brandAge">
+            <a href="./brands/jurassic/pro5/product.html" target="_blank" class="brandCard">
+              <div class="brandImg">
+                <img
+                  class="defaultImg"
+                  src="./brands/jurassic/pro4/thumb.jpg"
+                  alt="T-Rex"
+                />
+                <img
+                  class="hoverImg"
+                  src="./brands/jurassic/pro4/hover.jpg"
+                  alt="T-Rex"
+                />
+              </div>
+              <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+              </div>
+            </a>
+            <a href="./brands/hotwheel/pro5/thumb.jpg" target="_blank" class="brandCard">
+              <div class="brandImg">
+                <img
+                  class="defaultImg"
+                  src="./brands/hotwheel/pro5/thumb.jpg"
+                  alt="T-Rex"
+                />
+                <img
+                  class="hoverImg"
+                  src="./brands/hotwheel/pro5/hover.jpg"
+                  alt="T-Rex"
+                />
+              </div>
+              <div class="bTitle">
+                Giga shark rider with cars collection ....
+              </div>
+            </a>
+            <a href="./brands/jurassic/pro12/product.html" target="_blank" class="brandCard">
+              <div class="brandImg">
+                <img
+                  class="defaultImg"
+                  src="./brands/jurassic/pro12/thumb.jpg"
+                  alt="T-Rex"
+                />
+                <img
+                  class="hoverImg"
+                  src="./brands/jurassic/pro12/hover.jpg"
+                  alt="T-Rex"
+                />
+              </div>
+              <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+              </div>
+            </a>
+            <a href="./brands/jurassic/pro12/product.html" target="_blank" class="brandCard">
+              <div class="brandImg">
+                <img
+                  class="defaultImg"
+                  src="./brands/jurassic/pro3/thumb.jpg"
+                  alt="T-Rex"
+                />
+                <img
+                  class="hoverImg"
+                  src="./brands/jurassic/pro3/hover.jpg"
+                  alt="T-Rex"
+                />
+              </div>
+              <div class="bTitle">
+                Jurassic Park Electronic Real Feel Tyrannosaurus Rex With Sounds
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="br-right" onclick="moveAge(1)"><a>&#10095;</a></div>
+      <!-- Slider control button right -->
+    </section>
+    <!-- /// NEW ARRIVAL SECTION WITH SLIDER END HERE -->
+
+    <!-- /// Footer Section -->
+    <footer class="foot-section">
+      <br />
+      <div class="foot-logo">
+        <!-- /// A logo in the footer -->
+        <img src="./logo/Toyo toys.png" alt="Toyo Toys" />
+      </div>
+      <br />
+      <form class="foot-sub">
+        <!-- /// Subscribe button with input-->
+        <input
+          type="email"
+          placeholder="Subscribe here for upcoming updates"
+          required
+        />
+        <button class="submit">Subscribe</button>
+      </form>
+
+      <div class="foot-links">
+        <!-- /// Links of pages-->
+        <ul>
+          <li><a href="./webpages/about.html">About us</a></li>
+          <li><a href="./webpages/contact.html">Contact us</a></li>
+        </ul>
+        <ul class="social-links">
+          <li>
+            <a
+              href="https://www.instagram.com/aptechgardencenter/?hl=en"
+              target="_blank"
+              ><i class="fa fa-instagram"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://www.facebook.com/AptechGardenCenter/"
+              target="_blank"
+              ><i class="fa fa-facebook"></i
+            ></a>
+          </li>
+          <li>
+            <a href="https://aptechgarden.com/" target="_blank"
+              ><i class="fa fa-linkedin"></i
+            ></a>
+          </li>
+          <li>
+            <a href="https://wa.me/+923353507154" target="_blank"
+              ><i class="fa fa-whatsapp"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+      <br />
+      <p style="color: white">&copy; 2024 Toyo Toys. All rights reserved.</p>
+      <br />
+    </footer>
+    <!-- /// Footer End -->
+
+    <!-- LOGIN FORM WITH POSITION FIXED -->
+    <div class="formContainer">
+      <div class="formRow">
+        <a href="#" class="close">X</a>
+        <div class="formLogo">
+          <video src="./logo/Toyo anima.mp4" autoplay muted></video>
+        </div>
+        <div class="formField">
+          <form type="#">
+            <input
+              class="formInp"
+              type="email"
+              placeholder="Email address or phone number"
+              required
+            />
+            <input
+              class="formInp"
+              type="password"
+              placeholder="Password"
+              required
+            />
+            <button class="formBtn" type="submit">Log in</button>
+            <a href="#">Forgot password?</a>
+          </form>
+          <button class="formBtn">Sign up here</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- /// Javascript Here -->
+    <script src="./js/javascript.js"></script>
+    <!-- /// AOS ANIMATION JAVASCRIPT which will offline -->
+    <script src="./js/aos.js"></script>
+  </body>
+</html>
+
+<!-- AOS Animation Plugin -->
+<script>
+  AOS.init();
+</script>

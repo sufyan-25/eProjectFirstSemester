@@ -1,0 +1,44 @@
+.heading {
+    background: #ff6600;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.intro{
+    width: 90%;
+    height: 50%;
+}
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #ff6600;
+}
+
+section {
+    margin-bottom: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

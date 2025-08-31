@@ -1,0 +1,110 @@
+/* Apply on whole body or page */
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 768px) {
+    
+
+/* Navigation Logo Section */
+.nav-logo{
+    width: 100%;
+    margin: 0px;
+    text-align: center;
+
+}
+/* Navigation Search box */
+.nav-search-box{
+    width: 100%;
+    text-align: center;
+}
+.search{
+    width: 80%;
+    height: 25px;
+    font-size: 1em;
+}
+
+
+/* HERO / SLIDER SECTION ///START */
+.slideColumn1, .slideColumn3{
+    display: none;
+}
+
+.slide button{
+    position: absolute;
+    top: 70%;
+    transform: translateX(-50%);
+    width: 200px;
+    border-radius: 10px;
+    border: 0px;
+    height: 50px;
+}
+    /* ///Slider Controls */
+#btnLeft,#btnRight{
+    justify-content: center;
+    padding: 0px 0px;
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    background-color: rgba(0, 0, 0, 0.50);
+}
+#btnLeft{
+    left: 30%;
+    bottom: 5px;
+}
+#btnRight{
+    right: 30%;
+    bottom: 5px;
+}
+#btnLeft a, #btnRight a{
+    z-index: 4;
+}
+/* HERO / SLIDER SECTION ///END */
+
+
+/* Footer Section */
+.foot-section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(26, 26, 26);
+}
+.foot-logo{
+    height: 50px;
+}
+.foot-sub{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.foot-sub input{
+    width: 70%;
+    margin: 20px 20px;
+    padding: 0px 10px;  
+}
+.foot-sub button{
+    width: 100px;
+    margin-top: 10px;
+    height: 30px;
+    font-size: 0.9em;
+}
+.foot-links ul{
+    height: fit-content;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.foot-links ul li{
+    margin: 20px;
+}
+.foot-links .social-links{
+    display: flex;
+    flex-direction: row;
+}
+}

@@ -1,0 +1,302 @@
+/* Marquee just like news headline  */
+marquee{
+    height: 30px;
+    background: #ff6600;
+    background: linear-gradient(123deg, rgb(218, 93, 199) 31%,  rgb(255, 140, 0) 100%);
+    color: white;
+    font-size: 20px;
+    animation-name: blink;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+/* Product Page Styling */
+.pro-container{
+    width: 95%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2.5%;
+}
+.pro-row{
+    width: 100%;
+    height:fit-content;
+    display: flex;
+}
+/* Product Gallery  */
+.pro-gallery{
+    width: 45%;
+    margin-right: 5%;
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+}
+.pro-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 75%;
+    background-color: white;
+    overflow: hidden;
+}
+.pro-img .gallery{
+    width: fit-content;
+    height: 100%;
+}
+.img-selector{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.img-selector img:hover{
+    opacity: .8;
+    cursor: pointer;
+}
+.img-selector div{
+    border: 2px solid rgba(128, 128, 128, 0.225);
+    overflow: hidden;
+    border-radius: 10px;
+    width: 20%;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+}
+.thumb{
+    width: 100%;
+    height: fit-content;
+}
+
+/* Product detail styling here */
+.pro-detail{
+    width: 50%;
+    height: fit-content;
+}
+.buy{
+    width: 40%;
+    margin: 20px;
+    height: 50px;
+    border-radius: 5px;
+    border: 0px;
+    font-size: 18px;
+    cursor: pointer;
+    color: white;
+    background-color: #ff6600;
+    transition: all .5s ease-in-out;
+}
+.buy:hover{
+    opacity: .9;
+    font-size: 19px;
+}
+.pro-detail, .detailHead{
+    width: fit-content;
+    color: black;    
+    border-radius: 10px;
+    padding: 1.5%;
+    margin: 1.5%;
+
+}
+.pro-detail p{
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgba(26, 26, 26, 0.858);
+}
+.pdf{
+    gap: 20px;
+    border: 1px solid #ff6600;
+    border-radius: 5px;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pdf p{
+    font-size: 1em;
+    font-weight: normal;
+}
+.pdf:hover{
+    background-color: #ff6600d7;
+}
+
+/* Two tabs one for review and other for products details */
+.infoContainer{
+    background-color: #ff6600;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+}
+.infoButtons{
+    display: flex;  
+    width: 100%;
+    height: 50px;
+}
+.infoButtons button{
+    width: 90%;
+    border: 0px;
+    cursor: pointer;
+    font-size: 18px;
+    background-color: rgb(26, 26, 26);
+    color: white;
+}
+
+.infoShow.active{
+    background-color: #ff6600;
+    color: rgba(26, 26, 26, 0.858);
+    font-weight: bold;
+}
+
+.infoRow{
+    padding: 2%;
+}
+
+.info{
+    display: none;
+    flex-direction: column;
+    width: 90%;
+    height: fit-content;
+    background-color: rgb(231, 231, 231);
+    border-radius: 10px;
+}
+.info.active{
+    display: flex;
+}
+
+.info h1{
+    padding: 2% 2%;
+    color: rgb(22, 22 , 22);
+    font-size: 25px;
+}
+.info p,.info ul{
+    color: rgb(56, 56, 56);
+    height: fit-content;
+    padding: 1% 3%;
+    width: fit-content;
+}
+.info ul{
+    padding: 1% 4% 2% 8%;
+}
+.info ul li{
+    padding: 1% 0%;
+}
+
+.detailShow{
+    height: fit-content;
+    padding: 0% 0% 2% 2%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+/* Question / Users Review Section */
+
+.questSubContainer{
+    width: 100%;
+    padding: 3%;
+}
+.questSubContainer button{
+    padding: 15px;
+    background-color: #ff6600;
+    font-size: 15px;
+    font-weight: lighter;
+    border: 0px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+.questSubContainer button:hover{
+    opacity: .8;
+}
+.userForm{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    padding: 1%;
+    gap: 5px;
+}
+.userForm input{
+    padding: 10px;    
+}
+.questRow{
+    width: 90%;
+    height: fit-content;
+}
+
+
+@keyframes blink {
+    0%{
+        color: transparent;
+    }
+    50%{
+        color: antiquewhite;
+    }
+    100%{
+        color: transparent;
+    }
+}
+    
+
+@media screen and (max-width: 768px) {
+    .pro-container{
+        height: fit-content;
+    }
+    .pro-row{
+        flex-direction: column;
+        transition: all .5s ease-in-out;
+        height:fit-content;
+    }   
+    .pro-gallery{
+        width: 100%;
+        height: 100%;
+    }
+    .pro-img{
+        height: 70%;
+        width: 100%;
+        background-color: white;
+        overflow: hidden;
+    }
+    .pro-img .gallery{
+        width: 100%;
+        height: fit-content;
+    }    
+    .pro-detail{
+        width: 100%;
+        height: fit-content;
+    }
+    .info{
+        width: 95%;
+    }
+    .info h1{
+        font-size: 20px;
+    }
+    .info p,.info ul{
+    font-size: 15px;
+    }
+    .infoButtons button{
+        width: 90%;
+        border: 0px;
+        cursor: pointer;
+        font-size: 15px;
+        background-color: rgb(26, 26, 26);
+        color: white;
+    }
+    .questContainer h1{
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+    .questSubContainer button{
+        font-size: 12px;
+    }
+    .userForm{
+        width: 100%;
+        padding: 1%;
+        gap: 5px;
+    }
+    .userForm input{
+        padding: 10px;    
+    }
+}

@@ -1,0 +1,157 @@
+/* BRANDS SLIDER START HERE */
+/* Main Brand container styling */
+.top-brands {
+    width: 100%;
+    height: fit-content;
+    display: grid;
+    gap: 10px;
+    align-items: center;
+    justify-items: center;
+    grid-template-columns: 10% 1fr 10%;
+    transition: all .5s ease-in-out;
+}
+
+/* Brand Slider controls */
+.top-brands .br-left,
+.top-brands .br-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 100px;
+    cursor: pointer;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: 40px;
+}
+
+.br-left a,
+.br-right a {
+    color: rgb(26, 26, 26);
+    font-size: 60px;
+}
+
+.brand-container {
+    width: 100%;
+    height: fit-content;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-slider {
+    width: 200%;
+    height: 100%;
+    display: flex;
+    transition: all 0.5s ease-in-out;
+    align-items: center;
+}
+
+.brand-slide,
+.brandAge {
+    display: flex;
+    flex-shrink: 0;
+    width: 100%;
+    height: fit-content;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.brand-slide a {
+    cursor: pointer;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    margin: 2.5%;
+    padding: 10px;
+    width: 90%;
+    height: fit-content;
+    transition: all .5s ease-in-out;
+    position: relative;
+
+}
+
+.flip {
+    width: 100%;
+    height: fit-content;
+}
+
+/* Image Flip product flip */
+.brand-slide a:hover {
+    transform: rotateY(25deg);
+}
+
+/* **BRANDS SLIDER END HERE** */
+
+@media screen and (max-width: 850px) {
+
+    /* BRANDS SLIDER START HERE */
+    /* Main Brand container styling */
+    .top-brands {
+        width: 95%;
+        padding: 2.5%;
+        grid-template-columns: 10% 1fr 10%;
+    }
+
+    /* Brand Slider controls */
+    .top-brands .br-left,
+    .top-brands .br-right {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: aliceblue;
+        width: 50px;
+        height: 50px;
+        cursor: pointer;
+        border: 1px solid white;
+        border-radius: 50%;
+        font-size: 50px;
+    }
+
+    .br-left a,
+    .br-right a {
+        color: rgb(26, 26, 26);
+    }
+
+    /* Slider Cards */
+    .brand-container {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .brand-slider {
+        width: 200%;
+        height: 100%;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        transition: all 0.5s ease-in-out;
+        align-items: center;
+    }
+
+    .brand-slide,
+    .brandAge {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        flex-shrink: 0;
+        width: 200%;
+        height: 100%;
+        transform-style: preserve-3d;
+        perspective: 500px;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    /* **BRANDS SLIDER END HERE** */
+}

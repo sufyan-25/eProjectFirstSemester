@@ -1,0 +1,115 @@
+.formContainer {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 99;
+    background-color: #ff66006c;
+}
+.formRow {
+    position: relative;
+    width: 80%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    padding: 25px;
+    background-color: #ff6600;
+}
+.formLogo {
+    height: fit-content;
+    background-position: center;
+    background-size: cover;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+}
+.formLogo video{
+    border-radius: 25px;
+    width: 100%;
+    height: 100%;
+}
+.formField {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    gap: 10px;
+}
+.formField form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.formInp, .formBtn{
+    width: 80%;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    color: #ff6600;
+    outline-color: #ff6600;
+    animation-name: glow;
+    animation-iteration-count: infinite;
+    animation-duration: 5s;
+    font-size: 1rem;
+}
+@keyframes glow {
+    0%{
+        box-shadow: 5px 1px 10px transparent;
+    }
+    50%{
+        box-shadow: 1px 1px 10px rgba(231, 255, 11, 0.646);
+    }
+    100%{
+        box-shadow: 5px 1px 10px transparent;
+    }
+}
+.formBtn{
+    color: #ff6600;
+    background-color: rgb(22, 22, 22);
+}
+.close{
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    color: #ff6600;
+    border-radius: 50px;
+    transition: all .2s ease-in-out;
+    padding: 10px 14px 10px 14px;
+    font-weight: bold;
+    background-color: black;
+    transform: rotate(90deg);
+}
+.close:hover{
+    transform: rotate(0);
+    background-color: white;
+    color: black;
+
+}
+@media screen and (max-width: 999px) {    
+    .formLogo {
+        display: none;
+    }
+    
+    .formField {
+        width: 100%;
+    }
+    
+    .formField form {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }   
+}
